@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submitly</title>
+<script>
+// Addresses here are case-sensitive: send /Submitly, /SUBMITLY and the like to /submitly/
+if (/^\/submitly\/?$/i.test(location.pathname) && location.pathname !== '/submitly/') location.replace('/submitly/' + location.hash);
+</script>
+<style>body{font:500 18px/1.6 Arial,sans-serif;background:#eaf1fa;color:#1e2a47;display:grid;place-content:center;min-height:100vh;margin:0;text-align:center}a{color:#2563eb;font-weight:700}</style>
+</head>
+<body><p>This page doesn't exist.</p><p><a href="/submitly/">Go to Submitly</a></p></body>
+</html>
